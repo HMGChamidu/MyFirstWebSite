@@ -1,0 +1,18 @@
+
+.main{
+    width: 100%;
+    background: linear-gradient(to top,rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%), url(output_image.jpeg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    font-family:sans-serif;
+    background-attachment:fixed ;
+}
+
+.navbar{
+    width: 85%;
+    height: auto;
+    margin-left: 30px;
+    
+
+}
